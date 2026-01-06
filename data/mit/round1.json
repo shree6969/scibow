@@ -1,0 +1,344 @@
+{
+    "tournament": "2025 MIT Science Bowl High School Invitational",
+    "round": 1,
+    "questions": [
+      {
+        "id": 1,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "The Alps in northern Italy are an example of which of the following types of tectonic boundaries?",
+        "choices": {
+          "W": "Continental-continental convergence",
+          "X": "Continental-oceanic convergence",
+          "Y": "Oceanic-oceanic convergence",
+          "Z": "Continental-continental divergence"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 1,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Identify all of the following three landmarks that are usually glacial in origin: 1) Kettle lake; 2) Intermittent stream; 3) Submarine valley.",
+        "answer": "1 ONLY"
+      },
+      {
+        "id": 2,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which of the following compounds violates the octet rule?",
+        "choices": {
+          "W": "Sulfur tetrafluoride",
+          "X": "Ozone",
+          "Y": "Dinitrogen tetroxide",
+          "Z": "Phosphorus trichloride"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 2,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which of the following inorganic acids has the highest pKa?",
+        "choices": {
+          "W": "Sulfuric acid",
+          "X": "Hydrofluoric acid",
+          "Y": "Perchloric acid",
+          "Z": "Nitric acid"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 3,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Tay-Sachs disease is caused by a 4 base pair insertion into the hexosaminidase A gene. This insertion is an example of what type of mutation?",
+        "answer": "Frameshift mutation"
+      },
+      {
+        "id": 3,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Induced stem cells created from fibroblasts have which potency?",
+        "choices": {
+          "W": "Totipotent",
+          "X": "Unipotent",
+          "Y": "Multipotent",
+          "Z": "Pluripotent"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 4,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Half of 16^16 can be expressed as 2 raised to what power?",
+        "answer": "63"
+      },
+      {
+        "id": 4,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Juliet travels along latitude 60°N from 0°E to 45°W. If Earth's circumference is 40,000 km, how far does she travel?",
+        "answer": "2500"
+      },
+      {
+        "id": 5,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What type of prolonged torpor do animals undergo in harsh winter conditions?",
+        "answer": "Hibernation"
+      },
+      {
+        "id": 5,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What principle scores phylogenetic trees by minimizing total character-state changes?",
+        "answer": "Maximum parsimony"
+      },
+  
+      {
+        "id": 6,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "What is the net acceleration of an object at terminal velocity?",
+        "choices": {
+          "W": "g downward",
+          "X": "g/2 downward",
+          "Y": "0",
+          "Z": "g upward"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 7,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Which characteristics of meandering streams increase downstream: capacity, competence, gradient?",
+        "answer": "1 ONLY"
+      },
+  
+      {
+        "id": 8,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Given a fair die roll known to be even, what is the expected value?",
+        "answer": "4"
+      },
+  
+      {
+        "id": 9,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Foolish rice seedling disease is associated with hypersecretion of which hormone?",
+        "answer": "Gibberellins"
+      },
+  
+      {
+        "id": 10,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Methane monooxygenase converts methane into what alcohol?",
+        "answer": "Methanol"
+      },
+  
+      {
+        "id": 11,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "How many milliliters of 0.40 M HCl are required to titrate 25 mL of 0.16 M NaOH?",
+        "answer": "10"
+      },
+  
+      {
+        "id": 12,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "The angle of incidence is equal to which angle?",
+        "choices": {
+          "W": "Angle of refraction",
+          "X": "Angle of reflection",
+          "Y": "Critical angle",
+          "Z": "Brewster’s angle"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 13,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What causes the accelerating expansion of the universe?",
+        "answer": "Dark energy"
+      },
+  
+      {
+        "id": 14,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the momentum after a perfectly inelastic collision?",
+        "answer": "0.1"
+      },
+  
+      {
+        "id": 15,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Which theorems always apply to |x| on a closed interval?",
+        "answer": "1 AND 3"
+      },
+  
+      {
+        "id": 16,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which liquid property increases when a nonvolatile solute is added?",
+        "choices": {
+          "W": "Vapor pressure",
+          "X": "Surface tension",
+          "Y": "Freezing point",
+          "Z": "Boiling point"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 17,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Moths circling lights demonstrate which phenomenon?",
+        "choices": {
+          "W": "Kinesis",
+          "X": "Taxis",
+          "Y": "Tropism",
+          "Z": "Mimicry"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 18,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Which star mass has the longest lifespan?",
+        "choices": {
+          "W": "100",
+          "X": "10",
+          "Y": "1",
+          "Z": "0.1"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 19,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Gaussian elimination directly performs which task?",
+        "choices": {
+          "W": "Removing image blur",
+          "X": "Solving linear systems",
+          "Y": "Optimizing real-valued functions",
+          "Z": "Finding polynomial roots"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 20,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "multiple_choice",
+        "question": "Which statistic changes least when an outlier is introduced?",
+        "choices": {
+          "W": "Mean",
+          "X": "Median",
+          "Y": "Range",
+          "Z": "Variance"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 21,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "A photon converts into an electron–positron pair near a nucleus. What is this process?",
+        "answer": "Pair production"
+      },
+  
+      {
+        "id": 22,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "The Wolff–Chaikoff effect is caused by excess of which element?",
+        "answer": "Iodine"
+      },
+  
+      {
+        "id": 23,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which dopant creates a p-type semiconductor in silicon?",
+        "choices": {
+          "W": "Germanium",
+          "X": "Phosphorus",
+          "Y": "Antimony",
+          "Z": "Gallium"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 24,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Why is Mercury observed transiting the Sun only rarely?",
+        "choices": {
+          "W": "High orbital eccentricity",
+          "X": "Rapid precession",
+          "Y": "Only near aphelion",
+          "Z": "Orbit tilted relative to ecliptic"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 25,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "How many electrons are transferred per manganese atom in permanganate redox?",
+        "answer": "5"
+      }
+    ]
+  }

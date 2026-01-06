@@ -1,0 +1,574 @@
+{
+    "tournament": "2025 MIT Science Bowl High School Invitational",
+    "round": 3,
+    "questions": [
+      {
+        "id": 1,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which of the following bonds has the most ionic character?",
+        "choices": {
+          "W": "Potassium fluoride",
+          "X": "Potassium chloride",
+          "Y": "Rubidium fluoride",
+          "Z": "Rubidium chloride"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 1,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "In a 1 molar solution of a weak acid, the hydronium concentration is 1×10⁻⁶. What is the pKa of the acid?",
+        "answer": "12"
+      },
+  
+      {
+        "id": 2,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "El Niño involves a weakening of what prevailing global wind belts that blow between 0 and 30 degrees latitude?",
+        "answer": "Trade winds"
+      },
+      {
+        "id": 2,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Rank by increasing crustal thickness: 1) Continental shield; 2) Oceanic crust; 3) Mountain.",
+        "answer": "2, 1, 3"
+      },
+  
+      {
+        "id": 3,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "PCR denaturation disrupts which type of bond holding DNA strands together?",
+        "choices": {
+          "W": "Hydrogen",
+          "X": "Phosphodiester",
+          "Y": "Glycosidic",
+          "Z": "Amide"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 3,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which mutation in mRNA is silent?",
+        "choices": {
+          "W": "AUG → AAG",
+          "X": "UUA → UAA",
+          "Y": "GCA → GCAU",
+          "Z": "GGG → GGU"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 4,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "An asteroid with total energy greater than zero follows what trajectory around the Sun?",
+        "choices": {
+          "W": "Circle",
+          "X": "Ellipse",
+          "Y": "Parabola",
+          "Z": "Hyperbola"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 4,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "A charge is placed near an isolated conducting hollow sphere. Which must be true?",
+        "choices": {
+          "W": "Charge is repelled",
+          "X": "Sphere is negatively charged",
+          "Y": "No electric field exists inside the sphere",
+          "Z": "No electric field exists outside the sphere"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 5,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "If 3^x + 2^6 = 307, what is x?",
+        "answer": "5"
+      },
+      {
+        "id": 5,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the volume of a hexagonal pyramid of height 2 and base side length 3?",
+        "answer": "9√3"
+      },
+  
+      {
+        "id": 6,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What type of enzyme catalyzes phosphorylation of other proteins?",
+        "answer": "Kinases"
+      },
+      {
+        "id": 6,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Which materials have long-range periodic lattice structures: 1) Graphene; 2) Quartz; 3) Glass?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 7,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which trait is NOT characteristic of species near carrying capacity?",
+        "choices": {
+          "W": "Few offspring",
+          "X": "Semelparous",
+          "Y": "Type I survivorship",
+          "Z": "High parental care"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 7,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which techniques require NTPs: 1) Sanger sequencing; 2) PCR; 3) Western blot?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 8,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "A medial moraine on a glacier indicates what?",
+        "choices": {
+          "W": "At least one tributary glacier",
+          "X": "Piedmont glacier",
+          "Y": "Rapid melting",
+          "Z": "Icefall occurred"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 8,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Rank soil horizons by increasing organic content: 1) B; 2) O; 3) E.",
+        "answer": "3, 1, 2"
+      },
+  
+      {
+        "id": 9,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "What is the orbital radius of a 10 kg satellite compared to a 1 kg satellite?",
+        "choices": {
+          "W": "r/100",
+          "X": "r/10",
+          "Y": "r",
+          "Z": "10r"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 9,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "What is the orbital speed of a satellite experiencing 1600 N gravitational force at 25 m?",
+        "choices": {
+          "W": "150",
+          "X": "200",
+          "Y": "300",
+          "Z": "400"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 10,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "A rectangle has area 56 and side 7. If both sides increase by 1, what is the new area?",
+        "answer": "72"
+      },
+      {
+        "id": 10,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Given f(2x)=2x²+4x, what is f(1/2)?",
+        "answer": "9/8"
+      },
+  
+      {
+        "id": 11,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank salts by increasing lattice energy: BeO, MgF₂, LiCl.",
+        "answer": "3, 2, 1"
+      },
+      {
+        "id": 11,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "What are the signs of ΔH and ΔS when forming dicyanosilver?",
+        "choices": {
+          "W": "Positive, positive",
+          "X": "Positive, negative",
+          "Y": "Negative, positive",
+          "Z": "Negative, negative"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 12,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which law causes spontaneous disordering to increase entropy?",
+        "choices": {
+          "W": "Zeroth",
+          "X": "First",
+          "Y": "Second",
+          "Z": "Third"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 12,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which compound is mixed-valence?",
+        "choices": {
+          "W": "Al₂O₃",
+          "X": "Fe₃O₄",
+          "Y": "TiO₂",
+          "Z": "V₂O₅"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 13,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Where would a fully convective star appear on an H-R diagram?",
+        "choices": {
+          "W": "Top right",
+          "X": "Top left",
+          "Y": "Bottom right",
+          "Z": "Bottom left"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 13,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "What minimum declination is required for a star to be circumpolar at 23.5° N?",
+        "answer": "66.5"
+      },
+  
+      {
+        "id": 14,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which substance reacts with sodium metal in single replacement?",
+        "choices": {
+          "W": "Potassium",
+          "X": "Chlorine gas",
+          "Y": "Water",
+          "Z": "Rubidium chloride"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 14,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which alkali metal has the lowest melting point?",
+        "choices": {
+          "W": "Rubidium",
+          "X": "Cesium",
+          "Y": "Sodium",
+          "Z": "Potassium"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 15,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the space diagonal of a rectangular prism with sides 6, 8, and 24?",
+        "answer": "26"
+      },
+      {
+        "id": 15,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Which 2π intervals yield zero integral of sin(x)?",
+        "answer": "ALL"
+      },
+  
+      {
+        "id": 16,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "At the critical angle, what is the angle of refraction?",
+        "answer": "90"
+      },
+      {
+        "id": 16,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the pressure ratio PH₂ / PHe if helium is at half the temperature?",
+        "answer": "4"
+      },
+  
+      {
+        "id": 17,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What is the energy ratio of Richter 5.7 to 3.7 earthquakes?",
+        "answer": "1000"
+      },
+      {
+        "id": 17,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "A labeled mammogram dataset implies what ML category?",
+        "choices": {
+          "W": "Supervised learning",
+          "X": "Unsupervised learning",
+          "Y": "Reinforcement learning",
+          "Z": "Semi-supervised learning"
+        },
+        "answer": "W"
+      },
+  
+      {
+        "id": 18,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "What is the genome type of HIV?",
+        "choices": {
+          "W": "ssDNA",
+          "X": "ssRNA",
+          "Y": "dsDNA",
+          "Z": "dsRNA"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 18,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Given linked traits, what is the probability a yellow F2 pea is smooth?",
+        "answer": "0"
+      },
+  
+      {
+        "id": 19,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What neural network architecture underlies modern LLMs?",
+        "answer": "Transformer"
+      },
+      {
+        "id": 19,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "A material whose resistivity increases with temperature is best classified as:",
+        "choices": {
+          "W": "Conductor",
+          "X": "Insulator",
+          "Y": "Semiconductor",
+          "Z": "Superconductor"
+        },
+        "answer": "W"
+      },
+  
+      {
+        "id": 20,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What fluid circulates in an open circulatory system?",
+        "answer": "Hemolymph"
+      },
+      {
+        "id": 20,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What molecule forms rings keeping insect tracheae open?",
+        "answer": "Chitin"
+      },
+  
+      {
+        "id": 21,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the probability Tristan loses all his money?",
+        "answer": "1/2"
+      },
+      {
+        "id": 21,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Excluding January, which month has the most relatively prime dates?",
+        "answer": "November"
+      },
+  
+      {
+        "id": 22,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is KE/PE at half the amplitude in SHM?",
+        "answer": "3"
+      },
+      {
+        "id": 22,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the voltage across the 12 kΩ resistor?",
+        "answer": "3"
+      },
+  
+      {
+        "id": 23,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Which is NOT evidence that Triton was captured by Neptune?",
+        "choices": {
+          "W": "Retrograde orbit",
+          "X": "Similarity to S-type asteroids",
+          "Y": "High inclination",
+          "Z": "Nereid eccentricity"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 23,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "What process forms granules in the Sun’s photosphere?",
+        "choices": {
+          "W": "Conduction",
+          "X": "Convection",
+          "Y": "Radiation",
+          "Z": "Thermal diffusion"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 24,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which salt forms the most pH-neutral solution?",
+        "choices": {
+          "W": "Aluminum sulfate",
+          "X": "Potassium chloride",
+          "Y": "Sodium bicarbonate",
+          "Z": "Potassium fluoride"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 24,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which molecular formula fits combustion data?",
+        "choices": {
+          "W": "C4H8",
+          "X": "C5H8",
+          "Y": "C6H10",
+          "Z": "C7H10"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 25,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Spongocytes and choanocytes are found in which phylum?",
+        "choices": {
+          "W": "Ctenophora",
+          "X": "Cnidaria",
+          "Y": "Porifera",
+          "Z": "Cyclophoria"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 25,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Neuron 2 prevents neuron 3 from firing when both are active. What could be true?",
+        "choices": {
+          "W": "Long-term depression",
+          "X": "Long-term potentiation",
+          "Y": "Increased Na⁺ permeability",
+          "Z": "Increased Cl⁻ permeability"
+        },
+        "answer": "Z"
+      }
+    ]
+  }

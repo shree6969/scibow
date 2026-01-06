@@ -1,0 +1,563 @@
+{
+    "tournament": "2025 MIT Science Bowl High School Invitational",
+    "round": 4,
+    "questions": [
+      {
+        "id": 1,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "After spray paint hits and sticks to a wall, where are the majority of the momentum and kinetic energy transferred, respectively?",
+        "choices": {
+          "W": "In the paint and released as heat",
+          "X": "In the paint and in the Earth",
+          "Y": "In the Earth and released as heat",
+          "Z": "In the Earth and in the Earth"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 1,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "If the magnetic field strength quadruples, by what factor does the period of a charged particle in circular motion change?",
+        "answer": "1/4"
+      },
+  
+      {
+        "id": 2,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which amino acid, chemically similar to phenylalanine, is phosphorylated in insulin receptor dimerization?",
+        "choices": {
+          "W": "Threonine",
+          "X": "Tyrosine",
+          "Y": "Alanine",
+          "Z": "Histidine"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 2,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which technique could NOT be used to measure a transcriptome?",
+        "choices": {
+          "W": "Northern blotting",
+          "X": "RNA-seq",
+          "Y": "Fluorescence resonance energy transfer",
+          "Z": "RT-PCR followed by sequencing"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 3,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which brain region is most associated with fear learning?",
+        "choices": {
+          "W": "Amygdala",
+          "X": "Hypothalamus",
+          "Y": "Cerebellum",
+          "Z": "Wernicke’s area"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 3,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Which numbers of delocalized pi electrons produce aromatic hydrocarbons: 6, 7, 8?",
+        "answer": "1 ONLY"
+      },
+  
+      {
+        "id": 4,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "When 2025 is written in tally marks, how many vertical lines are drawn?",
+        "answer": "1620"
+      },
+      {
+        "id": 4,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "How many permutations of 1–6 exist if 6 cannot be first or last?",
+        "answer": "480"
+      },
+  
+      {
+        "id": 5,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Ten grams of which compound type produces the highest freezing point when dissolved?",
+        "choices": {
+          "W": "Molecular, low molar mass",
+          "X": "Ionic, low molar mass",
+          "Y": "Molecular, high molar mass",
+          "Z": "Ionic, high molar mass"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 5,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank by increasing first ionization energy: Silicon, Phosphorus, Sulfur.",
+        "answer": "1, 3, 2"
+      },
+  
+      {
+        "id": 6,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "What happens to P and S waves at the outer core?",
+        "choices": {
+          "W": "Both stopped",
+          "X": "P stopped, S refracted",
+          "Y": "P refracted, S stopped",
+          "Z": "Both refracted"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 6,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Where does magma form mainly by decompression melting?",
+        "answer": "2 AND 3"
+      },
+  
+      {
+        "id": 7,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "Which quantity has the same units as energy?",
+        "choices": {
+          "W": "Entropy",
+          "X": "Power",
+          "Y": "Impulse",
+          "Z": "Torque"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 7,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "Which statements about magnetic fields are true?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 8,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "If a triangle’s incircle radius is 3, what is the ratio of area to perimeter?",
+        "answer": "1.5"
+      },
+      {
+        "id": 8,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "How many delegations can be formed with equal Earthlings and Martians?",
+        "answer": "19"
+      },
+  
+      {
+        "id": 9,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What fluorescent protein fluoresces under blue light?",
+        "answer": "Green fluorescent protein"
+      },
+      {
+        "id": 9,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Where is most mass in a protoplanetary disk concentrated?",
+        "choices": {
+          "W": "At the center",
+          "X": "Near the center",
+          "Y": "Near the edge",
+          "Z": "At the edge"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 10,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "What volume do 2 moles of ideal gas occupy at STP (liters)?",
+        "answer": "45"
+      },
+      {
+        "id": 10,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank by increasing melting point: Gallium, Iodine, Lead.",
+        "answer": "1, 2, 3"
+      },
+  
+      {
+        "id": 11,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Order ribosomal sites by encounter time: A, E, P.",
+        "answer": "1, 3, 2"
+      },
+      {
+        "id": 11,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which treatments decrease chromatin compaction near a gene?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 12,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "How does an occluded front form?",
+        "choices": {
+          "W": "Cold front overtakes warm front",
+          "X": "Warm front overtakes cold front",
+          "Y": "Cold front overtakes cold front",
+          "Z": "Warm front overtakes warm front"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 12,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Which coastal landforms require wave refraction?",
+        "answer": "3 ONLY"
+      },
+  
+      {
+        "id": 13,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What type of learning explains reduced turtle retraction?",
+        "answer": "Habituation"
+      },
+      {
+        "id": 13,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which statements about mycorrhizae are true?",
+        "answer": "1 AND 3"
+      },
+  
+      {
+        "id": 14,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the ratio of combined surface area after cutting a cube in half?",
+        "answer": "4/3"
+      },
+      {
+        "id": 14,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the exponent of the largest power of 8 dividing 20!?",
+        "answer": "6"
+      },
+  
+      {
+        "id": 15,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Cross-links in rubber are formed between atoms of what element?",
+        "answer": "Sulfur"
+      },
+      {
+        "id": 15,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which quantity has the same SI units as seismic moment?",
+        "choices": {
+          "W": "Linear momentum",
+          "X": "Force",
+          "Y": "Angular momentum",
+          "Z": "Torque"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 16,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which compound is a Lewis acid but not a Brønsted–Lowry acid?",
+        "choices": {
+          "W": "Sulfuric acid",
+          "X": "Ammonia",
+          "Y": "Borane",
+          "Z": "Potassium iodide"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 16,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which element could produce a photoelectron spectrum with five peaks?",
+        "choices": {
+          "W": "Magnesium",
+          "X": "Aluminum",
+          "Y": "Potassium",
+          "Z": "Chromium"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 17,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "Which spherical cow reaches the bottom first?",
+        "choices": {
+          "W": "First, greater mass",
+          "X": "First, more centralized mass",
+          "Y": "Second, smaller moment of inertia",
+          "Z": "Second, less friction"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 17,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "Which properties remain constant for x(t)=√t?",
+        "answer": "NONE"
+      },
+  
+      {
+        "id": 18,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Io’s coloration is caused by allotropes of which element?",
+        "choices": {
+          "W": "Sulfur",
+          "X": "Phosphorus",
+          "Y": "Iron",
+          "Z": "Carbon"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 18,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "How long does a one-solar-mass star spend on the red giant branch?",
+        "choices": {
+          "W": "1 million years",
+          "X": "10 million years",
+          "Y": "100 million years",
+          "Z": "1 billion years"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 19,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "What describes electric potential inside a charged conducting sphere?",
+        "choices": {
+          "W": "Zero",
+          "X": "Nonzero constant",
+          "Y": "Increasing with radius",
+          "Z": "Decreasing with radius"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 19,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the normal force on a submerged 1 kg ball of volume 2 L?",
+        "answer": "9.8"
+      },
+  
+      {
+        "id": 20,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which percentile is closest to one standard deviation above the mean?",
+        "choices": {
+          "W": "68",
+          "X": "84",
+          "Y": "95",
+          "Z": "99"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 20,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Which transformations belong to SE(3)?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 21,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the minimum number of knights given the modular constraints?",
+        "answer": "138"
+      },
+      {
+        "id": 21,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the sum of coefficients of (x−2)^2(2x−3)(3x+5)?",
+        "answer": "-8"
+      },
+  
+      {
+        "id": 22,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Which wavelength is most impaired by humidity?",
+        "choices": {
+          "W": "1 mm",
+          "X": "1 cm",
+          "Y": "1 dm",
+          "Z": "1 m"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 22,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "How does an E7 galaxy differ from an E0 galaxy?",
+        "choices": {
+          "W": "More elongated",
+          "X": "Higher B−V index",
+          "Y": "More massive",
+          "Z": "Higher metallicity"
+        },
+        "answer": "W"
+      },
+  
+      {
+        "id": 23,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which heart chamber has the thickest myocardium?",
+        "choices": {
+          "W": "Right atrium",
+          "X": "Right ventricle",
+          "Y": "Left atrium",
+          "Z": "Left ventricle"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 23,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "ACE inhibitors block production of which hormone?",
+        "answer": "Angiotensin II"
+      },
+  
+      {
+        "id": 24,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which gas-phase molecule is nonplanar?",
+        "choices": {
+          "W": "XeF₄",
+          "X": "BBr₃",
+          "Y": "SCl₄",
+          "Z": "H₂O"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 24,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Average speed of an ideal gas is proportional to:",
+        "choices": {
+          "W": "T × M",
+          "X": "√(T × M)",
+          "Y": "T / M",
+          "Z": "√(T / M)"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 25,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the coefficient of static friction if tanθ=60°?",
+        "answer": "1.7"
+      },
+      {
+        "id": 25,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the efficiency of a Carnot engine between 270°C and 540°C?",
+        "answer": "0.3"
+      }
+    ]
+  }
+  

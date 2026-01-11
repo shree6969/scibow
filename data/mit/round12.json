@@ -1,0 +1,514 @@
+{
+  "tournament": "2025 MIT Science Bowl High School Invitational",
+  "round": 12,
+  "questions": [
+    {
+      "id": 1,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Identify all of the following three values for positive integer such 𝑥𝑛 that the equation = 2025 has exactly 10 distinct non-real roots: 1) 10; 2) 11; 3) 12.",
+      "answer": "2 AND 3"
+    },
+    {
+      "id": 1,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "multiple_choice",
+      "question": "Which of the following is closest to the cosine of 0.02 radians?",
+      "answer": "Y",
+      "choices": {
+        "W": "0.98",
+        "X": "0.998",
+        "Y": "0.9998",
+        "Z": "0.99998"
+      }
+    },
+    {
+      "id": 2,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Order the following three blood vessels from first to last in terms of time needed to reach them from the right ventricle: 1) Pulmonary vein; 2) Pulmonary artery; 3) Hepatic portal vein.",
+      "answer": "2, 1, 3"
+    },
+    {
+      "id": 2,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Which of the following glial cells is derived from hematopoi- etic stem cells?",
+      "answer": "W",
+      "choices": {
+        "W": "Microglia",
+        "X": "Oligodendrocytes",
+        "Y": "Ependymal cells",
+        "Z": "Astrocytes"
+      }
+    },
+    {
+      "id": 3,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Physicists at the Laboratory for Nuclear Science studied the nuclear decay of radium-226 compounds. Free radium-226 ejects five alpha particles and four beta particles to decay into what stable lead isotope?",
+      "answer": "LEAD-206"
+    },
+    {
+      "id": 3,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "The Collins Lab has artificially engineered gut bacteria that are resistant to the beta-lactam family of antibiotics. To do this, they genetically edited what enzyme that is responsible for cross linking peptidoglycan?",
+      "answer": "TRANSPEPTIDASE"
+    },
+    {
+      "id": 4,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "In a sodium-sulfur battery, molten sodium and molten sulfur react to form sodium polysulfide. Which of the following acts as the cathode in this reaction?",
+      "answer": "Y",
+      "choices": {
+        "W": "Molten sodium",
+        "X": "Molten sulfur",
+        "Y": "Graphite",
+        "Z": "Sodium polysulfide"
+      }
+    },
+    {
+      "id": 4,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following real gases has a compressibility factor greater than 1 at sufficiently low pressures?",
+      "answer": "W",
+      "choices": {
+        "W": "Hydrogen",
+        "X": "Ammonia",
+        "Y": "Methane",
+        "Z": "Sulfur hexafluoride"
+      }
+    },
+    {
+      "id": 5,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "What phenomenon occurs when adjacent crystals of a mineral share lattice points, causing them to grow in a symmetric manner?",
+      "answer": "CRYSTAL TWINNING"
+    },
+    {
+      "id": 5,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Although fluvial sediment transport ends at the mouth of a river, submarine fans may continue to transport terrigenous sediment hundreds of kilometers away from their associated river deltas. Which of the following best explains how submarine fans transport sediment? out carry sediment away from the river delta",
+      "answer": "Y",
+      "choices": {
+        "W": "Remanent river currents on the ocean floor continue to propagate sediment outwards",
+        "X": "Oceanic currents pick up river sediment and preserve their buoyancy until they eventually settle",
+        "Y": "Water-saturated sediment is denser than oceanic water and causes underwater landslides that",
+        "Z": "Earthquakes cause instability in the submarine fan, causing sediment to lurch downslope"
+      }
+    },
+    {
+      "id": 6,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "The amplitude of a damped harmonic oscillator decays with a half-life of 6 seconds. In seconds, what is the half-life of the oscillator’s total energy?",
+      "answer": "3"
+    },
+    {
+      "id": 6,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "An infinitely long straight wire carries a current of 5 amperes. In teslas and rounded to one significant figure, what is the magnetic field 1 centimeter from the wire?",
+      "answer": "0.0001 (ACCEPT: 1 × 10 −4 (READ: ONE TIMES TEN TO THE NEGATIVE FOURTH"
+    },
+    {
+      "id": 7,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Brian is studying addiction to Genshin Impact, where gamers’ reward system overreleases dopamine. Which of the following regions of gamers’ brains should Brian inhibit to treat this addiction?",
+      "answer": "X",
+      "choices": {
+        "W": "Pons",
+        "X": "Ventral tegmental area",
+        "Y": "Substantia nigra (read: sub-STAN-shee-uh NIGH-gruh)",
+        "Z": "Hypothalamus"
+      }
+    },
+    {
+      "id": 7,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Which of the following statements is NOT true about fluores- cence resonance electron energy transfer? each other",
+      "answer": "Y",
+      "choices": {
+        "W": "It is extremely sensitive to small changes in distance",
+        "X": "The energy is transferred through a nonradiative process",
+        "Y": "The radius of interaction is larger than the wavelength of light emitted",
+        "Z": "Measurements can be used to determine if two fluorophores are within a certain distance of"
+      }
+    },
+    {
+      "id": 8,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "The solvolysis of a fully deuterated alkyl iodide shows a large primary kinetic isotope effect. Which reaction mechanism is most likely?",
+      "answer": "Z",
+      "choices": {
+        "W": "SN1",
+        "X": "SN2",
+        "Y": "E1",
+        "Z": "E2"
+      }
+    },
+    {
+      "id": 8,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "An aqueous solution is prepared containing silver (I) acetate, barium acetate, and lithium acetate. Order the following three solutions in the order they should be added to selectively precipitate each metal: 1) Potassium fluoride; 2) Sodium chloride; 3) Sodium sulfate.",
+      "answer": "2, 3, 1"
+    },
+    {
+      "id": 9,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "A large sphere is travelling at constant velocity in space in zero gravity. Then it slowly enters a region with a constant gravitational field perpendicular to the sphere’s direction of motion, until the entire sphere is eventually contained in the region. Which of the following best describes the motion of the sphere from the instant it first enters the region to the instant it is fully inside the region?",
+      "answer": "Z",
+      "choices": {
+        "W": "Constant linear acceleration, zero angular acceleration",
+        "X": "Constant linear acceleration, nonzero angular acceleration",
+        "Y": "Increasing linear acceleration, zero angular acceleration",
+        "Z": "Increasing linear acceleration, nonzero angular acceleration"
+      }
+    },
+    {
+      "id": 9,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "Identify all of the following three systems that have identical momentum and energy eigenstates: 1) Free particle; 2) Harmonic oscillator; 3) Two-dimensional finite potential well.",
+      "answer": "1 ONLY"
+    },
+    {
+      "id": 10,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following best describes the most significant contribution of the 1883 eruption of Krakatoa to the global climate over the following year?",
+      "answer": "Z",
+      "choices": {
+        "W": "Dark carbon aerosols absorbed sunlight, raising temperatures",
+        "X": "Greenhouse gases trapped infrared radiation, raising temperatures",
+        "Y": "Ash blotted out the Sun, lowering temperatures",
+        "Z": "Sulfuric acid promoted cloud formation, lowering temperatures"
+      }
+    },
+    {
+      "id": 10,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "What type of volcanic eruption does not occur due to movement of magma, but rather groundwater coming in contact with magma and flashing to steam?",
+      "answer": "PHREATIC ERUPTION (ACCEPT: STEAM BLAST ERUPTION, ULTRAVULCA-"
+    },
+    {
+      "id": 11,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Experimental physicists at MIT study phase transitions in mag- netic materials by measuring the ratio of magnetization to magnetic field intensity. What quantity are they measuring?",
+      "answer": "MAGNETIC SUSCEPTIBILITY (DO NOT ACCEPT: SUSCEPTIBILIT"
+    },
+    {
+      "id": 11,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Scientists at the Drennan Lab are using X-ray imaging to elu- cidate complex 3D protein structures. What general class of techniques are the scientists using to reconstruct the 3D protein structure from a collection of 2D images?",
+      "answer": "TOMOGRAPHY"
+    },
+    {
+      "id": 12,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Identify all of the following three conic sections that can contain 3 or more collinear points: 1) Circle; 2) Parabola; 3) Hyperbola.",
+      "answer": "NONE"
+    },
+    {
+      "id": 12,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "The numbers 1, 2, 3, and 4 are written on a blackboard. Tim picks two numbers on the board, erases them, and writes their arithmetic mean. He repeats this until one number is left. What is the greatest possible value for the remaining number?",
+      "answer": "25/8"
+    },
+    {
+      "id": 13,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "A uniform and infinitely large plane of positive charge lies in 𝑥𝑦 𝑥 the -plane and is moving with constant speed in the positive- direction. Which of the following best describes the direction of the magnetic field experienced by a stationary observer at the point (0, 0, 1)? 𝑦 𝑦 𝑧 𝑧 𝑦",
+      "answer": "X",
+      "choices": {
+        "W": "Positive -direction",
+        "X": "Negative -direction",
+        "Y": "Positive -direction",
+        "Z": "Negative -direction"
+      }
+    },
+    {
+      "id": 13,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "In the rest frame of a laboratory, a muon has half-life 2 mi- croseconds. To the nearest microsecond, what is the half-life of a muon traveling at 99 percent of the speed of light?",
+      "answer": "14"
+    },
+    {
+      "id": 14,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers in the Hen group at MIT are extending parton model analysis to extract quark-gluon distributions inside correlated nucleon pairs. The researchers are primarily working with what theory that is the leading framework in describing the strong force?",
+      "answer": "QUANTUM CHROMODYNAMICS"
+    },
+    {
+      "id": 14,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers at CSAIL’s Complexity Theory Group are studying computational problems that are both in NP and NP-hard. What complexity class do these problems belong to?",
+      "answer": "NP-COMPLETE"
+    },
+    {
+      "id": 15,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following, in Kelvin, is closest to the average temperature of a Herbig-Haro Object?",
+      "answer": "W",
+      "choices": {
+        "W": "10,000",
+        "X": "100,000",
+        "Y": "1,000,000",
+        "Z": "10,000,000"
+      }
+    },
+    {
+      "id": 15,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "The Hilda asteroids share an orbital resonance with Jupiter and visit the L3, L4, and L5 lagrange points between Jupiter and the Sun at their aphelion. What is the ratio of the orbital period of Hilda asteroids with respect to Jupiter’s orbital period?",
+      "answer": "3:2"
+    },
+    {
+      "id": 16,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following homonuclear single bonds has the highest bond dissociation energy?",
+      "answer": "W",
+      "choices": {
+        "W": "H-H",
+        "X": "C-C",
+        "Y": "O-O",
+        "Z": "F-F"
+      }
+    },
+    {
+      "id": 16,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "When one mole of dry ice reversibly sublimes at -78.5 degrees celsius, 25 kilojoules of heat are released. To two significant figures and in joules per kelvin, what is the entropy of sublimation of one mole of dry ice?",
+      "answer": "+130"
+    },
+    {
+      "id": 17,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "multiple_choice",
+      "question": "Last year, competitors complained that math multiple choice answers favored certain letters over others, rather than being uniformly random. Which of the following statistical tests should the writers use to test this hypothesis?",
+      "answer": "Y",
+      "choices": {
+        "W": "One-tailed z test",
+        "X": "Two-tailed z test",
+        "Y": "Chi-squared test [kai squared]",
+        "Z": "Paired t test"
+      }
+    },
+    {
+      "id": 17,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Order the following three functions from smallest to largest based 𝑒−𝑥2 𝑒 on the value attained at their global maximum: 1) (read: to the power of quantity negative 𝑥2); 2) sin(𝑥)/(𝑥 + 1)4 (read: sine of 𝑥 divided by the quantity x+1 to the fourth power); 3) 𝑥𝑒−𝑥 𝑥 𝑒 𝑥 (read: times to the negative ).",
+      "answer": "2, 3, 1"
+    },
+    {
+      "id": 18,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "In humans, negative feedback systems exist for many kinds of signals. In males, Sertoli cells prevent the overproduction of sperm by releasing what hormone which inhibits FSH release?",
+      "answer": "INHIBIN"
+    },
+    {
+      "id": 18,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Order the following three immune cells by increasing side scatter when conducting flow cytometry: 1) T cell; 2) Monocyte; 3) Basophil",
+      "answer": "1, 2, 3"
+    },
+    {
+      "id": 19,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "How many terminal zeroes does the binary representation of 17 factorial have?",
+      "answer": "15"
+    },
+    {
+      "id": 19,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "If the five by five matrix has a determinant of 3, what is the 𝑀 determinant of the matrix 2 (read: 2 times M)?",
+      "answer": "96"
+    },
+    {
+      "id": 20,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A laser beam is pointed at a pool with an index of refraction of 1.3. If the incident angle of the beam at the air-water interface is 8 degrees, then to one significant figure and in degrees, what is its refracted angle?",
+      "answer": "6"
+    },
+    {
+      "id": 20,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A small particle is sliding near the bottom of a frictionless hemispherical bowl with a diameter of 5 meters. To one significant figure and in seconds, what is the period of the particle’s small oscillations?",
+      "answer": "3"
+    },
+    {
+      "id": 21,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "The Pentelute Group developed PyBinder to calculate the p-values of proteomic studies. Which of the following rates, in expectation, is equal to the p-value of an experiment?",
+      "answer": "W",
+      "choices": {
+        "W": "Rate of false positives",
+        "X": "Rate of false negatives",
+        "Y": "Rate of true positives",
+        "Z": "Rate of true negatives"
+      }
+    },
+    {
+      "id": 21,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "The Ono Lab studied minerals containing sulfur isotopes from the Great Oxidation Event. Identify all of the following three minerals that contain oxidized sulfur: 1) Galena; 2) Pyrite; 3) Anhydrite.",
+      "answer": "2 AND 3"
+    },
+    {
+      "id": 22,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which planet in our solar system has the largest Hill sphere?",
+      "answer": "Z",
+      "choices": {
+        "W": "Earth",
+        "X": "Mars",
+        "Y": "Uranus",
+        "Z": "Neptune"
+      }
+    },
+    {
+      "id": 22,
+      "phase": "bonus",
+      "subject": "Earthandspace",
+      "category": "short_answer",
+      "question": "Identifyallofthefollowingthreeluminosityrelations that are correctly paired with their respective galaxy type: 1) Faber-Jackson relation, elliptical; 2) Tully-Fisher relation, spiral; 3) M-sigma relation, irregular.",
+      "answer": "1 AND 2"
+    },
+    {
+      "id": 23,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Order the following three types of muscle by increasing maxi- mum V (read: Vee-max) of their myosin ATPases: 1) Cardiac; 2) Skeletal; 3) Smooth. max",
+      "answer": "3, 1, 2"
+    },
+    {
+      "id": 23,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Verno is studying a certain drug-protein complex localized to the membrane. He uses FRET (read: fret) to measure interaction between the drug and the protein. As his fluorescence signal increases in the FRET experiment, Verno photobleaches the membrane and finds that the fluorescence does not fully recover to its pre-bleach level. Which of the following is a logical conclusion he can make about the drug-protein complex?",
+      "answer": "X",
+      "choices": {
+        "W": "They are interacting and increasing membrane fluidity",
+        "X": "They are interacting and decreasing membrane fluidity",
+        "Y": "They are not interacting and increasing membrane fluidity",
+        "Z": "They are not interacting and decreasing membrane fluidity"
+      }
+    },
+    {
+      "id": 24,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "How many nodal planes does the highest occupied molecular orbital of 1,3,5-hexatriene have?",
+      "answer": "3"
+    },
+    {
+      "id": 24,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "Identify all of the following three reactions that could be propagation steps in the mechanism of an atmospheric reaction: 1) Water reacts with chlorine radical to yield hydrogen chloride and hydroxyl radical; 2) Hydrogen reacts with oxygen radical to yield water; 3) Water photolyzes to yield hydrogen and hydroxyl radical.",
+      "answer": "1 ONLY"
+    },
+    {
+      "id": 25,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "If the height from which water is poured into a lake is doubled while its flow rate remains constant, by what factor does the amplitude of the ripples produced change? √ √ √",
+      "answer": "Y",
+      "choices": {
+        "W": "1/2 (read: one over two)",
+        "X": "2/2 (read: the square root of two over two)",
+        "Y": "2 (read: the square root of two)",
+        "Z": "2"
+      }
+    },
+    {
+      "id": 25,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "Evan adiabatically and reversibly expands an ideal gas from 1 liter to 10 liters. Rank the following three gases in order of increasing final temperature after this process: 1) Sulfur hexafluoride; 2) Carbon dioxide; 3) Hydrogen.",
+      "answer": "3, 2, 1"
+    }
+  ]
+}

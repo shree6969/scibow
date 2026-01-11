@@ -1,0 +1,526 @@
+{
+    "tournament": "2025 MIT Science Bowl High School Invitational",
+    "round": 6,
+    "questions": [
+      {
+        "id": 1,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Tim flips a fair coin 10 times. Given the first 3 flips are the same, what is the expected total number of heads?",
+        "answer": "5"
+      },
+      {
+        "id": 1,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "The sum of the first 100 positive integers was calculated as 5599 after appending a zero to one number. Which number was entered incorrectly?",
+        "answer": "61"
+      },
+  
+      {
+        "id": 2,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What small regulatory protein tags most eukaryotic proteins for degradation?",
+        "answer": "Ubiquitin"
+      },
+      {
+        "id": 2,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which animal has a heart most similar to that of a human?",
+        "choices": {
+          "W": "Turtles",
+          "X": "Birds",
+          "Y": "Fish",
+          "Z": "Squids"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 3,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "A trait is passed from a woman to all her children but not from her brother to his offspring. What inheritance pattern is most likely?",
+        "choices": {
+          "W": "X-linked recessive",
+          "X": "Autosomal recessive",
+          "Y": "Mitochondrial",
+          "Z": "Y-linked"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 3,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which organism undergoes mitosis without nuclear envelope breakdown?",
+        "choices": {
+          "W": "Dinoflagellate",
+          "X": "Yeast",
+          "Y": "Diatom",
+          "Z": "Fern"
+        },
+        "answer": "W"
+      },
+  
+      {
+        "id": 4,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "How does the period of a spring-mass system on an inclined plane change as the incline increases?",
+        "choices": {
+          "W": "Uniformly increases",
+          "X": "Uniformly decreases",
+          "Y": "Increases then decreases",
+          "Z": "Remains constant"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 4,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the speed (m/s) of a 1 kg particle with 1 μC charge falling 2 m toward a charged sheet with E = 9 MV/m?",
+        "answer": "6"
+      },
+  
+      {
+        "id": 5,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which group 14 oxide has the highest normal melting point?",
+        "choices": {
+          "W": "Carbon dioxide",
+          "X": "Silicon dioxide",
+          "Y": "Germanium dioxide",
+          "Z": "Tin dioxide"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 5,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank by increasing pKa: ethanol, acetaldehyde, ethane.",
+        "answer": "1, 2, 3"
+      },
+  
+      {
+        "id": 6,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "What role does latent heat play in strengthening mid-latitude cyclones?",
+        "choices": {
+          "W": "Absorbed during condensation",
+          "X": "Released during condensation",
+          "Y": "Absorbed during precipitation",
+          "Z": "Released during precipitation"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 6,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Which depositional features are typically sorted?",
+        "answer": "2 AND 3"
+      },
+  
+      {
+        "id": 7,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What work (J) is required to separate two charged parallel plates to infinity?",
+        "answer": "0.25"
+      },
+      {
+        "id": 7,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "At what minimum angle will a cylinder tip before slipping?",
+        "choices": {
+          "W": "30",
+          "X": "37",
+          "Y": "53",
+          "Z": "60"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 8,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "How does a foreland basin form?",
+        "choices": {
+          "W": "Crustal flexure from mountain load",
+          "X": "Bending near subduction zones",
+          "Y": "Thermal subsidence",
+          "Z": "Interior downwarping"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 8,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Order ocean carbon species by increasing concentration.",
+        "answer": "1, 3, 2"
+      },
+  
+      {
+        "id": 9,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What two-carbon molecule is released each cycle of beta-oxidation?",
+        "answer": "Acetyl-CoA"
+      },
+      {
+        "id": 9,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which agents are involved in the positive feedback of labor?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 10,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Nitrogen-rich subsurface oceans on Triton are stabilized by what molecule?",
+        "answer": "Ammonia"
+      },
+      {
+        "id": 10,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What is the spin of octahedral low-spin Fe(II)?",
+        "answer": "0"
+      },
+  
+      {
+        "id": 11,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "At constant pressure, ideal gas density is proportional to T raised to what power?",
+        "answer": "-1"
+      },
+      {
+        "id": 11,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "What is the reduction potential (V) for Ce(IV) → Ce(s)?",
+        "answer": "-1.4"
+      },
+  
+      {
+        "id": 12,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "multiple_choice",
+        "question": "For which x can √[3](60x) not be simplified?",
+        "choices": {
+          "W": "6",
+          "X": "9",
+          "Y": "12",
+          "Z": "15"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 12,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "multiple_choice",
+        "question": "Expected number of painted faces on a random unit cube from an n×n×n cube?",
+        "choices": {
+          "W": "1/(6n²)",
+          "X": "6/n²",
+          "Y": "1/(6n)",
+          "Z": "6/n"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 13,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "What is the ratio of orbital periods for planets with semi-major axes 6 AU and 3 AU?",
+        "choices": {
+          "W": "1",
+          "X": "1.4",
+          "Y": "2",
+          "Z": "2.8"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 13,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What will the charge be after another day if it decays from 54 μC to 36 μC in one day?",
+        "answer": "24"
+      },
+  
+      {
+        "id": 14,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Which pair does NOT have stable Lagrange points?",
+        "choices": {
+          "W": "Sun–Venus",
+          "X": "Earth–Moon",
+          "Y": "Saturn–Titan",
+          "Z": "Pluto–Charon"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 14,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Order spectral classes by increasing Balmer line strength.",
+        "answer": "2, 1, 3"
+      },
+  
+      {
+        "id": 15,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "How many distinct 13C NMR signals are in hexamethylbenzene?",
+        "answer": "2"
+      },
+      {
+        "id": 15,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank real gases by increasing van der Waals a constant.",
+        "answer": "1, 3, 2"
+      },
+  
+      {
+        "id": 16,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "multiple_choice",
+        "question": "How many intersection points do y = e^x − 1 and y = √x have?",
+        "choices": {
+          "W": "0",
+          "X": "1",
+          "Y": "2",
+          "Z": "3"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 16,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "After long time, how many of 1000 robots are humming in expectation?",
+        "answer": "400"
+      },
+  
+      {
+        "id": 17,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What algorithm computes gradients in deep neural networks?",
+        "answer": "Backpropagation"
+      },
+      {
+        "id": 17,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What model type is trained on vast datasets for many tasks?",
+        "answer": "Foundation model"
+      },
+  
+      {
+        "id": 18,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What common opening serves reproductive, digestive, and excretory tracts in nonmammals?",
+        "answer": "Cloaca"
+      },
+      {
+        "id": 18,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What bile pigment results from heme breakdown?",
+        "answer": "Bilirubin"
+      },
+  
+      {
+        "id": 19,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the total work done by air resistance on a pendulum mass?",
+        "answer": "-19.6"
+      },
+      {
+        "id": 19,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the speed of a projectile at half its maximum height?",
+        "answer": "9"
+      },
+  
+      {
+        "id": 20,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Which variable star is not driven by the kappa mechanism?",
+        "choices": {
+          "W": "RR Lyrae",
+          "X": "Cepheid",
+          "Y": "Mira",
+          "Z": "Delta Scuti"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 20,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "How long is Mercury’s orbital period (Earth days)?",
+        "answer": "88"
+      },
+  
+      {
+        "id": 21,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "What causes triboluminescence?",
+        "choices": {
+          "W": "Thermal excitation",
+          "X": "Sound waves",
+          "Y": "Magnetic fields",
+          "Z": "Mechanical stress"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 21,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What quasiparticles describe quantized lattice vibrations?",
+        "answer": "Phonons"
+      },
+  
+      {
+        "id": 22,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which term makes the helium Schrödinger equation intractable?",
+        "choices": {
+          "W": "Electron kinetic energy",
+          "X": "Nuclear kinetic energy",
+          "Y": "Electron–nucleus attraction",
+          "Z": "Electron–electron repulsion"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 22,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "In which solutions is Cu(OH)₂ more soluble than in pure water?",
+        "answer": "1 AND 3"
+      },
+  
+      {
+        "id": 23,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Order digestive enzymes by encounter: amylase, trypsin, pepsin.",
+        "answer": "1, 3, 2"
+      },
+      {
+        "id": 23,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which phylum could develop missing organs after early blastomere removal?",
+        "answer": "3 ONLY"
+      },
+  
+      {
+        "id": 24,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What value of a makes |secθ| > a iff |cscθ| < a always true?",
+        "answer": "√2"
+      },
+      {
+        "id": 24,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the tens digit of 11^2025?",
+        "answer": "5"
+      },
+  
+      {
+        "id": 25,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "How many equilibrium points does U(x)=x³−3x have?",
+        "answer": "2"
+      },
+      {
+        "id": 25,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "Which material has excess electron holes?",
+        "answer": "3 ONLY"
+      }
+    ]
+  }

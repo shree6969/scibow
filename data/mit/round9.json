@@ -1,0 +1,544 @@
+{
+  "tournament": "2025 MIT Science Bowl High School Invitational",
+  "round": 9,
+  "questions": [
+    {
+      "id": 1,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "In iodine heptafluoride, what is the bond angle in degrees between adjacent equatorial fluorine atoms?",
+      "answer": "72"
+    },
+    {
+      "id": 1,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "If the average lengths of a carbon carbon single bond and carbon carbon double bond are 154 and 134 picometers, respectively, which of the following is closest to the length in picometers of the carbon carbon bond in acetylene?",
+      "answer": "X",
+      "choices": {
+        "W": "110",
+        "X": "120",
+        "Y": "130",
+        "Z": "140"
+      }
+    },
+    {
+      "id": 2,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A cylindrical resistor is created with the two circular faces of the cylinder as the two terminals. If its diameter is tripled and its length halved, by what factor is the resistance multiplied?",
+      "answer": "1/18"
+    },
+    {
+      "id": 2,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A uniform sphere is released from rest at the top of a 30 degree ℎ incline with height . When the sphere reaches the bottom of the incline, it continues sliding up ℎ a frictionless 45 degree incline. In terms of , what is the maximum height the sphere reaches on the 45 degree incline?",
+      "answer": "5"
+    },
+    {
+      "id": 3,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "The point (−3 , 8) is rotated 90 ◦ (read: 90 degrees) clockwise around 𝑦 𝑥 the origin, then reflected across the line = . What is the coordinates of the image of these transformations?",
+      "answer": "(3 , 8)"
+    },
+    {
+      "id": 3,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Consider a 5 by 5 square lattice of points, such that the spaces between these points form a 4 by 4 grid of squares. How many unordered pairs of points in the lattice have a distance of at least 5 units?",
+      "answer": "10"
+    },
+    {
+      "id": 4,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Tyrosinase (read: tie-RAH-sin-ase) is lacking in individuals with what disorder which is characterized by a lack of melanin production in keratinocytes (read: kerr-uh-TEE-noh-sights)?",
+      "answer": "ALBINISM"
+    },
+    {
+      "id": 4,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Stimulated emission depletion microscopy is a novel mi- croscopy technique which utilizes selective deactivation of neighboring fluorophores to narrow down their effective fluorescence spot and overcome the diffraction limit. This is similar to the function of what group of cells in the eye?",
+      "answer": "W",
+      "choices": {
+        "W": "Horizontal cells",
+        "X": "Rods",
+        "Y": "Ganglion cells",
+        "Z": "Bipolar cells"
+      }
+    },
+    {
+      "id": 5,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following soil horizons is the most likely to contain high levels of kaolinite?",
+      "answer": "Z",
+      "choices": {
+        "W": "O",
+        "X": "A",
+        "Y": "E",
+        "Z": "B"
+      }
+    },
+    {
+      "id": 5,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "Rank the following four greenhouse gases by increas- ing 100-year global warming potential: 1) Carbon dioxide; 2) Methane; 3) Water vapor; 4) Nitrous oxide.",
+      "answer": "3, 1, 2, 4"
+    },
+    {
+      "id": 6,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "Researchersatthe Broad Institutearestudyingbiologicalfactors underlying the epithelial to mesenchymal transition in metastatic mesoderm-derived epithelial cancerous tissue. Which of the following types of cancer were the researchers studying?",
+      "answer": "Z",
+      "choices": {
+        "W": "Ductal carcinoma",
+        "X": "Basal cell carcinoma",
+        "Y": "Colon adenocarcinoma",
+        "Z": "Renal cell carcinoma"
+      }
+    },
+    {
+      "id": 6,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "The Collins Lab used high-throughput screening to identify semapimod as a potential new drug to target antibiotic-resistant bacteria. Unlike traditional antibi- otics, semapimod succeeds at disrupting which of the following processes in antibiotic-resistant bacteria?",
+      "answer": "Z",
+      "choices": {
+        "W": "Cellular respiration",
+        "X": "Protein biosynthesis",
+        "Y": "DNA replication",
+        "Z": "Membrane permeabilization"
+      }
+    },
+    {
+      "id": 7,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "Jacob discovers a material whose relative permitivity and relative permeability are both equal to 5. Giving your answer to one significant figure in scientific notation, and in meters per second, what is the speed of light in this medium?",
+      "answer": "6 × 107"
+    },
+    {
+      "id": 7,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A mass on a string rotates in a vertical circle such that the tension in the string is zero when the mass is at its highest point. What is the ratio between the mass’s speed at the lowest and highest points of the circle, respectively? √",
+      "answer": "5"
+    },
+    {
+      "id": 8,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers at CSAIL’s Computation Structures Group are devel- oping memory-efficient numerical computing systems. Under the two’s complement scheme, what is the maximum value of a signed 8-bit integer?",
+      "answer": "127"
+    },
+    {
+      "id": 8,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "The Kulik Group discovered an alkane monooxygenase that cat- alyzes the defluorination of 1-fluorooctane to produce octanal. How many electrons are transferred per mole of 1-fluorooctane by this reaction?",
+      "answer": "2"
+    },
+    {
+      "id": 9,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Mick is taking a rare walk outside and sees that the sun has been dulled into a dot with no halo. Which of the following clouds is most likely responsible for this?",
+      "answer": "Y",
+      "choices": {
+        "W": "Cirrus",
+        "X": "Cirrostratus",
+        "Y": "Altostratus",
+        "Z": "Nimbostratus"
+      }
+    },
+    {
+      "id": 9,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "Greenschist is green because it contains high levels of what phyllosilicate mineral that is also common in low-grade metamorphic rocks like phyllite?",
+      "answer": "CHLORITE"
+    },
+    {
+      "id": 10,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Most strains of syphillis are resistant to 50S inhibiting an- tibiotics such as macrolides because they contain mutations in what enzyme found in the large ribosomal subunit that catalyzes the formation of peptide bonds?",
+      "answer": "PEPTIDYL TRANSFERASE"
+    },
+    {
+      "id": 10,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "A population initially in Hardy-Weinberg equillibrium is fixed at a locus, until one individual introduces a mutant allele. Given that the allele is highly beneficial, and inherited autosomal recessively, which of the following best describes how the frequency of the new mutant allele will change?",
+      "answer": "X",
+      "choices": {
+        "W": "Increasing rapidly at first, then slowly until fixation",
+        "X": "Increasing slowly at first, then rapidly until fixation",
+        "Y": "Sinusoidally increasing and decreasing",
+        "Z": "Increasing slowly at first, then decreasing until equillibrium"
+      }
+    },
+    {
+      "id": 11,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Simmons Hall has 5500 windows across 300 dorm rooms. What is 𝑛 𝑛 the maximum number such that at least one dorm room is guaranteed to have at least windows?",
+      "answer": "19"
+    },
+    {
+      "id": 11,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "A function is concave up and increasing on a given interval. Identify all of the following options that are guaranteed to be an overestimate for the area under the curve: 1) Left Riemann sum; 2) Right Riemann sum; 3) Trapezoidal sum.",
+      "answer": "2 AND 3"
+    },
+    {
+      "id": 12,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following is the major product from reacting 2-butyne with hydrogen gas over a lead-poisoned palladium catalyst?",
+      "answer": "Y",
+      "choices": {
+        "W": "n-Butane",
+        "X": "But-1-ene",
+        "Y": "Cis-but-2-ene",
+        "Z": "Trans-but-2-ene"
+      }
+    },
+    {
+      "id": 12,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "Identify all of the following three values of the angular momentum quantum number that are allowed for an electron occupying a hydrogen atom’s 3p orbital: 1) 𝐿 = −2; 2) 𝐿 = 0; 3) 𝐿 = 2.",
+      "answer": "NONE"
+    },
+    {
+      "id": 13,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Larry is studying fragile X syndrome, which follows an X-linked dominant inheritance that gets worse every generation. Which of the following causes could explain why this is true?",
+      "answer": "W",
+      "choices": {
+        "W": "Trinucleotide repeat expansion",
+        "X": "Hypermethylation of X chromosome",
+        "Y": "Loss of function inversion",
+        "Z": "Gain of function insertion"
+      }
+    },
+    {
+      "id": 13,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "In the evolution of vertebrates, order the following three traits by the order in which they evolved: 1) Amniotic egg; 2) Mineralized skeleton; 3) Limbs with digits.",
+      "answer": "2, 3, 1"
+    },
+    {
+      "id": 14,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following cycloalkanes releases the most heat per carbon atom when combusted?",
+      "answer": "W",
+      "choices": {
+        "W": "Cyclopropane",
+        "X": "Cyclopentane",
+        "Y": "Cycloheptane",
+        "Z": "Cyclononane"
+      }
+    },
+    {
+      "id": 14,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "In the most stable chair conformation of cis 1-fluoro- 3-tert-butyl cyclohexane, which of the following are the positions of the fluoro and tert-butyl substituents, respectively?",
+      "answer": "W",
+      "choices": {
+        "W": "Equatorial, equatorial",
+        "X": "Equatorial, axial",
+        "Y": "Axial, equatorial",
+        "Z": "Axial, axial"
+      }
+    },
+    {
+      "id": 15,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "How many positive integer factors does 111,111 have?",
+      "answer": "32"
+    },
+    {
+      "id": 15,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "An isosceles trapezoid has three congruent sides and an angle measuring 60 degrees. If one of its sides has length 4, what are all possible values for its perimeter?",
+      "answer": "10, 20"
+    },
+    {
+      "id": 16,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "A series RLC circuit performs damped oscillations analogous to those of a damped spring-mass oscillator. If the reciprocal of capacitance corresponds to the spring constant in a spring-mass system, the inductance is analogous to what quantity?",
+      "answer": "W",
+      "choices": {
+        "W": "Mass",
+        "X": "Spring constant",
+        "Y": "Drag coefficient",
+        "Z": "Q factor"
+      }
+    },
+    {
+      "id": 16,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "Jack shines a flashlight on a piece of metal and is disappointed to find that he does not observe the photoelectric effect. Identify all of the following three reasons that could explain why: 1) The light’s intensity is too low; 2) The light’s wavelength is too low; 3) The light must be directed normal to the metal’s surface.",
+      "answer": "NONE"
+    },
+    {
+      "id": 17,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "The end of a protostar’s evolution along the Hayashi track is marked by what event?",
+      "answer": "X",
+      "choices": {
+        "W": "Nuclear fusion of helium-3 begins",
+        "X": "Formation of a radiative core",
+        "Y": "Formation of bipolar outflows",
+        "Z": "Kelvin-Helmholtz contraction ceases"
+      }
+    },
+    {
+      "id": 17,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "The radii of the Moon and the Earth both double at constant density, while their average separation distance remains unchanged. By what factor does the average height of the ocean’s tides change?",
+      "answer": "16"
+    },
+    {
+      "id": 18,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "Physicists at the Laboratory for Nuclear Science created an animated video to help visualize simulations of heavy atomic nuclei. Which of the following lengthscales is most appropriate for the atomic nuclei in their video?",
+      "answer": "Z",
+      "choices": {
+        "W": "Micrometer",
+        "X": "Nanometer",
+        "Y": "Picometer",
+        "Z": "Femtometer"
+      }
+    },
+    {
+      "id": 18,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers from the Freedman Lab studied spin-phonon cou- pling in an organometallic complex. Identify all of the following three values that could be the spin of a phonon: 1) 0; 2) 1/2; 3) 1.",
+      "answer": "1 AND 3"
+    },
+    {
+      "id": 19,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following elements has the greatest second ionization energy?",
+      "answer": "Y",
+      "choices": {
+        "W": "Fluorine",
+        "X": "Neon",
+        "Y": "Sodium",
+        "Z": "Magnesium"
+      }
+    },
+    {
+      "id": 19,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "A solution containing zinc (II) is electrolyzed by an 8 ampere current for 12 hours. To the nearest tenth of a mole, at most how much metallic zinc is deposited? .",
+      "answer": "1 8"
+    },
+    {
+      "id": 20,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "A patient suffers a localized stroke that destroys their entire thalamus. Which of the following senses would be LEAST affected?",
+      "answer": "Y",
+      "choices": {
+        "W": "Vision",
+        "X": "Audition",
+        "Y": "Olfaction",
+        "Z": "Gustation"
+      }
+    },
+    {
+      "id": 20,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Hybridomas (read: high-bruh-DOH-muhs) are a type of syn- thetic tumor used to produce monoclonal antibodies. They are made by fusing immortal myeloma cells with what immune cell type?",
+      "answer": "B CELL (ACCEPT: PLASMA B CELL)"
+    },
+    {
+      "id": 21,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following characteristics is most similar between Kuiper belt objects and scattered disk objects?",
+      "answer": "X",
+      "choices": {
+        "W": "Orbital period",
+        "X": "Perihelion distance",
+        "Y": "Orbital eccentricity",
+        "Z": "Orbital inclination"
+      }
+    },
+    {
+      "id": 21,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "At which of the following redshift values would you be most likely to spot a quasar?",
+      "answer": "X",
+      "choices": {
+        "W": "0.5",
+        "X": "2",
+        "Y": "6",
+        "Z": "20"
+      }
+    },
+    {
+      "id": 22,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "A spherical dust particle has a terminal velocity through air of v. In terms of v, which of the following is closest to the terminal velocity through air of a spherical dust particle made from the same material but with twice the radius?",
+      "answer": "X",
+      "choices": {
+        "W": "v",
+        "X": "1.4v",
+        "Y": "2v",
+        "Z": "4v"
+      }
+    },
+    {
+      "id": 22,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A planet has a semimajor axis of 2 . 5×1011 (read: two point five times ten to the eleventh) meters and a semiminor axis of 2 . 4 × 1011 (read: two point four times ten to the eleventh) meters. In meters and to two significant figures, what is the minimum distance between the planet and its star?",
+      "answer": "1 . 8 × 1011"
+    },
+    {
+      "id": 23,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "multiple_choice",
+      "question": "How many solutions are there from 0 to 2 for the equation √ sin 𝑥 + cos 𝑥 = 3 (read: the sine of x plus the cosine of x equals the square root of three)?",
+      "answer": "W",
+      "choices": {
+        "W": "0",
+        "X": "1",
+        "Y": "2",
+        "Z": "4"
+      }
+    },
+    {
+      "id": 23,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Mingwen chooses three distinct numbers from the set of integers from 1 to 5, inclusive. What is the expected value of the range of his set?",
+      "answer": "3"
+    },
+    {
+      "id": 24,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers at the Jagoutz Group studied the serpentenization (read: serpent-ehn-eye-zay-tion) of olivine in Mars’s crust. Serpentenization is evidence for the ancient presence of what gas in Mars’s atmosphere?",
+      "answer": "WATER VAPOR (ACCEPT: WATER, H O, DO NOT ACCEPT: O )"
+    },
+    {
+      "id": 24,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "Researchers at CSAIL’s Spoken Language Systems Group recently published a study inferring from the joint distribution of a passage of text. Which of the following best characterizes the entropy of the joint distribution when all random variables are mutually independent?",
+      "answer": "X",
+      "choices": {
+        "W": "At a global minimum",
+        "X": "At a global maximum",
+        "Y": "At a saddle point",
+        "Z": "At a non-critical point"
+      }
+    },
+    {
+      "id": 25,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following is the highest occupied molecular orbital in a semiconductor?",
+      "answer": "W",
+      "choices": {
+        "W": "Valence band",
+        "X": "Conduction band",
+        "Y": "Band gap",
+        "Z": "Fermi level"
+      }
+    },
+    {
+      "id": 25,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Triphenylamine has a much greater bond angle than ammonia, trimethylamine, and nitrogen trifluoride. Which of the following best explains why?",
+      "answer": "W",
+      "choices": {
+        "W": "The nitrogen atom in triphenylamine is sp2 hybridized",
+        "X": "Phenyl groups create significant steric hindrance",
+        "Y": "Phenyl groups have a low effective electronegativity",
+        "Z": "Phenyl groups have a high effective electronegativity"
+      }
+    }
+  ]
+}

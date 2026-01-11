@@ -1,0 +1,556 @@
+{
+    "tournament": "2025 MIT Science Bowl High School Invitational",
+    "round": 5,
+    "questions": [
+      {
+        "id": 1,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which state leads to the highest expression of the lac operon?",
+        "choices": {
+          "W": "High lactose, high glucose",
+          "X": "High lactose, low glucose",
+          "Y": "Low lactose, high glucose",
+          "Z": "Low lactose, low glucose"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 1,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Statoliths that help plant roots sense gravity are specialized versions of what organelle?",
+        "answer": "Amyloplast"
+      },
+  
+      {
+        "id": 2,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "IscB proteins are evolutionary ancestors of what CRISPR gene-editing protein?",
+        "answer": "Cas9"
+      },
+      {
+        "id": 2,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which value could NOT be the product of elements in a hash set of prime numbers?",
+        "choices": {
+          "W": "51",
+          "X": "67",
+          "Y": "70",
+          "Z": "75"
+        },
+        "answer": "Z"
+      },
+  
+      {
+        "id": 3,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "Simplify cot(x)·sin²(x)/cos(x).",
+        "answer": "sin x"
+      },
+      {
+        "id": 3,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the remainder when 2x⁴ − 3x³ + 5x − 9 is divided by x − 2?",
+        "answer": "9"
+      },
+  
+      {
+        "id": 4,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the angular frequency (rad/s) of a wave with period 6 seconds?",
+        "answer": "1"
+      },
+      {
+        "id": 4,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the relative speed of two spacecraft fragments after each receives an impulse of 1500 N·s?",
+        "answer": "11.25"
+      },
+  
+      {
+        "id": 5,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "A gas effuses three times faster than water vapor. What could the gas be?",
+        "choices": {
+          "W": "Hydrogen",
+          "X": "Helium",
+          "Y": "Carbon dioxide",
+          "Z": "Sulfur dioxide"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 5,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "What is the average oxidation state of technetium in Tc₂₀O₆₈⁴⁻?",
+        "choices": {
+          "W": "+6.4",
+          "X": "+6.6",
+          "Y": "+6.8",
+          "Z": "+7"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 6,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "In which season do atmospheric CO₂ concentrations typically peak in the Northern Hemisphere?",
+        "choices": {
+          "W": "Winter",
+          "X": "Spring",
+          "Y": "Summer",
+          "Z": "Fall"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 6,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "If Earth stopped rotating, how would atmospheric circulation change?",
+        "choices": {
+          "W": "Intensified three-cell circulation",
+          "X": "Weakened three-cell circulation",
+          "Y": "Single cell per hemisphere with rising air at equator",
+          "Z": "Single cell per hemisphere with rising air at poles"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 7,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the net torque on a 6 m seesaw with 20 kg and 30 kg masses on opposite ends?",
+        "answer": "294"
+      },
+      {
+        "id": 7,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the moment of inertia of a 10 kg solid sphere (radius 3 m) about a tangent axis?",
+        "answer": "126"
+      },
+  
+      {
+        "id": 8,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which quantum number can be −1?",
+        "choices": {
+          "W": "Principal",
+          "X": "Azimuthal",
+          "Y": "Magnetic",
+          "Z": "Spin"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 8,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Rank unit cells by increasing packing efficiency: BCC, simple cubic, HCP.",
+        "answer": "2, 1, 3"
+      },
+  
+      {
+        "id": 9,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the probability that a random chord of a regular decagon is not a side?",
+        "answer": "7/9"
+      },
+      {
+        "id": 9,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "How many four-digit numbers have digit product 2025?",
+        "answer": "6"
+      },
+  
+      {
+        "id": 10,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Subterranean rivers are most common in which rock type?",
+        "choices": {
+          "W": "Limestone",
+          "X": "Sandstone",
+          "Y": "Granite",
+          "Z": "Shale"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 10,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Rank gems by increasing Mohs hardness: Topaz, Diamond, Pearls.",
+        "answer": "3, 1, 2"
+      },
+  
+      {
+        "id": 11,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "What structure prevents plant cells from lysing in hypotonic environments?",
+        "answer": "Cell wall"
+      },
+      {
+        "id": 11,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which DNA strand has the lowest melting point?",
+        "choices": {
+          "W": "TTAGAAT",
+          "X": "ACTCAGA",
+          "Y": "ACTACGT",
+          "Z": "GCGCCTT"
+        },
+        "answer": "W"
+      },
+  
+      {
+        "id": 12,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "Which imaging technique tracks radioactive fluorinated glucose?",
+        "answer": "Positron emission tomography"
+      },
+      {
+        "id": 12,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "short_answer",
+        "question": "What type of isomerism relates L and D amino acids?",
+        "answer": "Enantiomerism"
+      },
+  
+      {
+        "id": 13,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the probability of rolling a one with a weighted die proportional to face value?",
+        "answer": "1/21"
+      },
+      {
+        "id": 13,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What is the smallest integer with log* equal to 4?",
+        "answer": "17"
+      },
+  
+      {
+        "id": 14,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "What mating system do elk most likely follow?",
+        "choices": {
+          "W": "Monogamy",
+          "X": "Polyandry",
+          "Y": "Polygyny",
+          "Z": "Promiscuity"
+        },
+        "answer": "Y"
+      },
+      {
+        "id": 14,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "multiple_choice",
+        "question": "Which process is least affected by calcium chelation?",
+        "choices": {
+          "W": "Fertilization envelope formation",
+          "X": "Action potential initiation",
+          "Y": "Long-term potentiation",
+          "Z": "Peristalsis"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 15,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which molecule is nonpolar?",
+        "choices": {
+          "W": "ClF₃",
+          "X": "PF₃",
+          "Y": "ClF₅",
+          "Z": "PF₅"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 15,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "multiple_choice",
+        "question": "Which ions are hydrated by the most water molecules?",
+        "choices": {
+          "W": "Small radius, low charge",
+          "X": "Small radius, high charge",
+          "Y": "Large radius, low charge",
+          "Z": "Large radius, high charge"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 16,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "Which quark configuration has the same net charge as a proton?",
+        "choices": {
+          "W": "uuu",
+          "X": "uud",
+          "Y": "udd",
+          "Z": "ddd"
+        },
+        "answer": "X"
+      },
+      {
+        "id": 16,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "multiple_choice",
+        "question": "If Mingwen moves toward a stationary loudspeaker, what must he observe?",
+        "choices": {
+          "W": "Higher amplitude",
+          "X": "Lower amplitude",
+          "Y": "Higher frequency",
+          "Z": "Lower frequency"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 17,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "multiple_choice",
+        "question": "Where are blue stragglers found relative to the main sequence turnoff?",
+        "choices": {
+          "W": "Up and left",
+          "X": "Up and right",
+          "Y": "Down and left",
+          "Z": "Down and right"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 17,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Order energy densities by dominance: dark energy, matter, radiation.",
+        "answer": "3, 2, 1"
+      },
+  
+      {
+        "id": 18,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Where are quasars found?",
+        "choices": {
+          "W": "Planetary rings",
+          "X": "Spiral arms",
+          "Y": "Gamma ray burst remnants",
+          "Z": "Bright galactic cores"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 18,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "What magnetism does a fully aligned spin glass exhibit?",
+        "choices": {
+          "W": "Paramagnetism",
+          "X": "Diamagnetism",
+          "Y": "Ferromagnetism",
+          "Z": "Antiferromagnetism"
+        },
+        "answer": "Y"
+      },
+  
+      {
+        "id": 19,
+        "phase": "toss-up",
+        "subject": "Math",
+        "category": "multiple_choice",
+        "question": "What 3D shape is the locus of points equidistant from a line?",
+        "choices": {
+          "W": "Cylinder",
+          "X": "Sphere",
+          "Y": "Ellipsoid",
+          "Z": "Paraboloid"
+        },
+        "answer": "W"
+      },
+      {
+        "id": 19,
+        "phase": "bonus",
+        "subject": "Math",
+        "category": "short_answer",
+        "question": "What percent of 45 equals 65% of 18?",
+        "answer": "26"
+      },
+  
+      {
+        "id": 20,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "Sound intensity from a point source scales with what power of distance?",
+        "answer": "-2"
+      },
+      {
+        "id": 20,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "At what time is force maximized if p(t)=−2t³+9t²−12t+1?",
+        "answer": "3/2"
+      },
+  
+      {
+        "id": 21,
+        "phase": "toss-up",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "How many sigma bonds are in ethane?",
+        "answer": "7"
+      },
+      {
+        "id": 21,
+        "phase": "bonus",
+        "subject": "Chemistry",
+        "category": "short_answer",
+        "question": "Which rotational symmetries are present in benzene?",
+        "answer": "1 AND 2"
+      },
+  
+      {
+        "id": 22,
+        "phase": "toss-up",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Which R² value indicates the best goodness of fit?",
+        "choices": {
+          "W": "-0.1",
+          "X": "0.2",
+          "Y": "0.5",
+          "Z": "0.8"
+        },
+        "answer": "Z"
+      },
+      {
+        "id": 22,
+        "phase": "bonus",
+        "subject": "Energy",
+        "category": "multiple_choice",
+        "question": "Lithium-6 atoms at nanokelvin temperatures form what state of matter?",
+        "choices": {
+          "W": "Plasma",
+          "X": "Superfluid",
+          "Y": "Ferromagnet",
+          "Z": "Bose–Einstein condensate"
+        },
+        "answer": "X"
+      },
+  
+      {
+        "id": 23,
+        "phase": "toss-up",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Golden Gate and Gibson assembly use what class of enzymes?",
+        "answer": "Restriction enzyme"
+      },
+      {
+        "id": 23,
+        "phase": "bonus",
+        "subject": "Biology",
+        "category": "short_answer",
+        "question": "Which vitamins are excreted in urine in significant amounts?",
+        "answer": "ALL"
+      },
+  
+      {
+        "id": 24,
+        "phase": "toss-up",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Which anomalies were caused by giant impacts?",
+        "answer": "ALL"
+      },
+      {
+        "id": 24,
+        "phase": "bonus",
+        "subject": "Earth and Space",
+        "category": "short_answer",
+        "question": "Order regions by increasing aggregate mass: asteroid belt, Kuiper belt, Oort cloud.",
+        "answer": "1, 2, 3"
+      },
+  
+      {
+        "id": 25,
+        "phase": "toss-up",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "How long does it take a cop accelerating at 5 m/s² to catch a car moving at 30 m/s?",
+        "answer": "12"
+      },
+      {
+        "id": 25,
+        "phase": "bonus",
+        "subject": "Physics",
+        "category": "short_answer",
+        "question": "What is the rest-mass energy of a 1 kg object (J)?",
+        "answer": "9×10^16"
+      }
+    ]
+  }

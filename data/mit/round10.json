@@ -1,0 +1,568 @@
+{
+  "tournament": "2025 MIT Science Bowl High School Invitational",
+  "round": 10,
+  "questions": [
+    {
+      "id": 1,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Vector 𝑎 (read: a) has magnitude 20 and vector 𝑏 (read: b) has magnitude 25. If the magnitude of 𝑎· 𝑏 (read: a dot b) is 400, what is the magnitude of 𝑎× 𝑏 (read: a cross b)?",
+      "answer": "300"
+    },
+    {
+      "id": 1,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "The MIT Engineers and Harvard Crimsons are playing a best-of- seven series against each other, where the first team to win four games wins the series. If both teams have an equal probability of winning a game, what is the probability the MIT Engineers win the series in game 7?",
+      "answer": "5/32"
+    },
+    {
+      "id": 2,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following best explains how atmo- spheric CO interacts with oceanic buffering? 2 2 2 2 2",
+      "answer": "W",
+      "choices": {
+        "W": "Dissolved CO reacts with water to form acid and consumes carbonate",
+        "X": "Dissolved CO reacts with water to yield carbonate ions",
+        "Y": "Dissolved CO reacts with water to form carbonate, which consumes carbonic acid",
+        "Z": "Dissolved CO reacts with water to form carbonate, which further yields carbonic acid"
+      }
+    },
+    {
+      "id": 2,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Stephen is journeying to the center of the Earth, starting in the middle of Germany and digging down into the mantle. Which of the following best summarizes the rocks he will see, in order?",
+      "answer": "W",
+      "choices": {
+        "W": "Granite, peridotite (read: puh-RID-uh-tight)",
+        "X": "Granite, komatiite (read: kuh-MAT-ee-ite)",
+        "Y": "Granite, basalt, peridotite",
+        "Z": "Granite, basalt, komatiite"
+      }
+    },
+    {
+      "id": 3,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Mathematicians in the Sheffield Group searched for paths that pass through each of the vertices of a regular graph exactly once. What type of paths are these?",
+      "answer": "HAMILTONIAN PATHS (ACCEPT: HAMILTONIAN, HAMILTON PATHS, DO"
+    },
+    {
+      "id": 3,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Scientists at the Reddien Lab in the Whitehead Institute are studying the delta notch pathway, which specifies how neuronal cells such as glia (read: glee-ah) differentiate. The delta notch pathway secretes factors that induce some of these glia to guide the axons for newly growing neurons. What kind of glia perform this function?",
+      "answer": "RADIAL"
+    },
+    {
+      "id": 4,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Selenaishand-pollinatingacarrotplantwithself-incompatibility genotype S1S2. Successful fertilization would only be possible if carrots used which type of self-incompatibility and if the plant supplying the pollen had what self-incompatibility genotype, respectively?",
+      "answer": "Z",
+      "choices": {
+        "W": "Sporophytic, S1S2",
+        "X": "Sporophytic, S2S3",
+        "Y": "Gametophytic, S1S2",
+        "Z": "Gametophytic, S2S3"
+      }
+    },
+    {
+      "id": 4,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Which of the following molecules would be most readily recognized by a macrophage?",
+      "answer": "W",
+      "choices": {
+        "W": "Phosphatidylserine",
+        "X": "Phosphatidylcholine",
+        "Y": "Sphingomyelin",
+        "Z": "Cholesterol"
+      }
+    },
+    {
+      "id": 5,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "Charles is fleeing from Earth in a relativistic spaceship. From his perspective, he experiences a constant acceleration in his direction of motion in the absence of gravity. From the perspective of an observer on Earth, which of the following choices best describes Charles’s speed and momentum over time, respectively?",
+      "answer": "Y",
+      "choices": {
+        "W": "Increases without bound, increases without bound",
+        "X": "Increases without bound, approaches a finite value",
+        "Y": "Approaches a finite value, increases without bound",
+        "Z": "Approaches a finite value, approaches a finite value"
+      }
+    },
+    {
+      "id": 5,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A spin-1/2 particle’s normalized wave function has an amplitude of 0 . 42 − 0 . 56 𝑖 (read: zero point four two minus zero point five six i) in the spin-up state. What is the probability of the particle being measured in the spin-down state?",
+      "answer": "0.51 (ACCEPT: 51%)"
+    },
+    {
+      "id": 6,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following hydrocarbons must contain a pi bond? 3 4 5 8 5 10 6 10",
+      "answer": "W",
+      "choices": {
+        "W": "C H (read: C three H four)",
+        "X": "C H",
+        "Y": "C H",
+        "Z": "C H"
+      }
+    },
+    {
+      "id": 6,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following reagents should be added to cyclo- hexene to produce an optically active diol as the major product?",
+      "answer": "W",
+      "choices": {
+        "W": "Acidified peroxy acid",
+        "X": "Catalytic osmium tetroxide",
+        "Y": "Basified potassium permanganate",
+        "Z": "Ozone with dimethyl sulfide"
+      }
+    },
+    {
+      "id": 7,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "multiple_choice",
+      "question": "The cone 𝑧 = 𝑥2 + 𝑦2 (read: z equals the square root of the quantity x squared plus y squared) is intersected by the plane 𝑧 = 2 𝑥 − 1. Which of the following best describes the curve of intersection?",
+      "answer": "W",
+      "choices": {
+        "W": "Hyperbola",
+        "X": "Parabola",
+        "Y": "Ellipse",
+        "Z": "Degenerate"
+      }
+    },
+    {
+      "id": 7,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "If 𝑥 is a positive real number such that 𝑥 + 1/𝑥 = 5 (read: x plus quantity one over x equals five), evaluate (𝑥 − 1/𝑥)2 (read: open parentheses x minus quantity one over x close parentheses squared).",
+      "answer": "21"
+    },
+    {
+      "id": 8,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "A cord is wrapped around a vertical pulley, and masses of 3 kilograms and 6 kilograms are suspended from either side. The masses are then allowed to fall. Which of the following is closest to the tension in the cord in Newtons?",
+      "answer": "X",
+      "choices": {
+        "W": "30",
+        "X": "40",
+        "Y": "60",
+        "Z": "90"
+      }
+    },
+    {
+      "id": 8,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "Olivia releases the bob of a 1 meter-long pendulum from an angle of 90 degrees from the vertical. In seconds, which of the following is closest to its resulting period?",
+      "answer": "Z",
+      "choices": {
+        "W": "1",
+        "X": "1.7",
+        "Y": "2",
+        "Z": "2.4"
+      }
+    },
+    {
+      "id": 9,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Dr. Julius has come across a shocking patient who requires an immediate blood transfusion. The patient has the Bombay phenotype, meaning she possesses no antigens on her red blood cells. Identify all of the following four blood types that would be able to safely give her a transfusion: 1) A; 2) B; 3) O; 4) AB.",
+      "answer": "NONE"
+    },
+    {
+      "id": 9,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Which of the following structures do NOT contain phospho- diester bonds?",
+      "answer": "X",
+      "choices": {
+        "W": "active Ras (read: rahs)",
+        "X": "p53",
+        "Y": "ribosome",
+        "Z": "spliceosome"
+      }
+    },
+    {
+      "id": 10,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "Researchers at the Institute for Medical Engineering and Science tested the limits of vision-language models. Vision-language models process captions to images using which of the following types of embeddings?",
+      "answer": "X",
+      "choices": {
+        "W": "scalar",
+        "X": "vector",
+        "Y": "matrix",
+        "Z": "function"
+      }
+    },
+    {
+      "id": 10,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Researchers at CSAIL’s Complexity Theory group are studying randomized algorithms. Which class of randomized algorithms use random sampling to approxi- mate numerical solutions for otherwise intractable problems?",
+      "answer": "MONTE CARLO"
+    },
+    {
+      "id": 11,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Jerry is in Florida and the weather report says a late afternoon thunderstorm is highly likely. However, at noon, Jerry only sees short, isolated clouds in the sky. What general type of cloud best describes what Jerry likely sees?",
+      "answer": "X",
+      "choices": {
+        "W": "Nimbostratus",
+        "X": "Cumulus",
+        "Y": "Altocumulus",
+        "Z": "Cirrocumulus"
+      }
+    },
+    {
+      "id": 11,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "Which of the following best describes the cause of the 1980 eruption of Mount St. Helens?",
+      "answer": "W",
+      "choices": {
+        "W": "An earthquake triggered a landslide which triggered the eruption",
+        "X": "Glacial movements triggered a landslide which triggered the eruption",
+        "Y": "Small phreatic eruptions triggered glacial melting which triggered the eruption",
+        "Z": "An earthquake triggered magmatic outgassing which triggered the eruption"
+      }
+    },
+    {
+      "id": 12,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "The energy of the hydrogen atom’s sole electron is propor- tional to its principal quantum number raised to what power?",
+      "answer": "-2"
+    },
+    {
+      "id": 12,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "A 1 mole sample decays with a rate constant of 0.1 inverse seconds. How much of the sample has decayed after 30 seconds?",
+      "answer": "Y",
+      "choices": {
+        "W": "75%",
+        "X": "90%",
+        "Y": "95%",
+        "Z": "99%"
+      }
+    },
+    {
+      "id": 13,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "The speed at which water exits a water fountain is proportional to the gauge pressure of the water stream raised to what power?",
+      "answer": "Y",
+      "choices": {
+        "W": "-1",
+        "X": "-1/2",
+        "Y": "1/2",
+        "Z": "1"
+      }
+    },
+    {
+      "id": 13,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "A right square pyramid with a base of width 20 centimeters and a height of 10 centimeters is held with its apex pointing directly downwards and completely filled with 20 Newtons of an ideal fluid. In Newtons and rounded to one significant figure, what is the magnitude of the force on each lateral face of the pyramid?",
+      "answer": "7"
+    },
+    {
+      "id": 14,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following is the highest occupied molecular orbital of the hydroxyl radical?",
+      "answer": "W",
+      "choices": {
+        "W": "Nonbonding orbital on oxygen",
+        "X": "Sigma bonding orbital",
+        "Y": "Sigma antibonding orbital",
+        "Z": "Pi bonding orbital"
+      }
+    },
+    {
+      "id": 14,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "In which of the following solvents would hydrofluoric acid have the highest pKa?",
+      "answer": "X",
+      "choices": {
+        "W": "Pyridine",
+        "X": "Glacial acetic acid",
+        "Y": "Water",
+        "Z": "Ethanol"
+      }
+    },
+    {
+      "id": 15,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Rank the following three cell membranes in increasing per- meability to water: 1) Collecting duct cell exposed to ADH; 2) Myelin sheath of neuron; 3) Erythryocyte membrane.",
+      "answer": "2, 3, 1"
+    },
+    {
+      "id": 15,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "short_answer",
+      "question": "Sean is forcing Aryan to write biology questions and traps him inside a room at a high altitude. While Aryan adapts to these conditions, identify all of the following three changes that would occur: 1) Increased hematocrit; 2) Increased 2,3 BPG concentration in erythrocytes; 3) Increased erythropoetin (read: eh-rith-roh-POY-tin) secretion.",
+      "answer": "ALL"
+    },
+    {
+      "id": 16,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "multiple_choice",
+      "question": "Ethan has a set containing the first ten positive integers and 𝑛 computes the least common multiple of this set. He adds a number to this set, and finds that the 𝑛 least common multiple of the new set is greater. Which of the following could be the value of ?",
+      "answer": "X",
+      "choices": {
+        "W": "14",
+        "X": "16",
+        "Y": "18",
+        "Z": "20"
+      }
+    },
+    {
+      "id": 16,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Donald has 0 clams and a fair coin. He begins flipping the coin. Every time the coin lands heads, he gains a clam. Every time the coin lands tails, his clams triple. What is the expected number of clams he has after 5 turns?",
+      "answer": "15.5"
+    },
+    {
+      "id": 17,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "The Quantum Measurement Group is using X-ray absorption spectroscopy, or XAS, to study lanthanide-based materials. The wavelength of the hard X-rays used in XAS is closest to which of the following length scales?",
+      "answer": "X",
+      "choices": {
+        "W": "Length of a viral capsid",
+        "X": "Radius of a hydrogen atom",
+        "Y": "Diameter of a proton",
+        "Z": "Thickness of a human hair"
+      }
+    },
+    {
+      "id": 17,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "The Gilliard Group is using NMR spectroscopy to follow the synthesis of heterocycles. Identify all of the following three heteroatomic nuclei that are NMR- active: 1) Boron-11; 2) Nitrogen-14; 3) Nitrogen-15.",
+      "answer": "ALL"
+    },
+    {
+      "id": 18,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "In the cores of some extremely massive stars, absorption of gamma rays by atomic nuclei may lead to pair production, which rapidly reduces the radiation pressure of the star. What type of supernova, which leaves behind no remnant, is formed as a result?",
+      "answer": "PAIR-INSTABILITY"
+    },
+    {
+      "id": 18,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "Identify all of the following three compounds that have been detected on Titan: 1) Methane; 2) Ethane; 3) Propane",
+      "answer": "ALL"
+    },
+    {
+      "id": 19,
+      "phase": "toss-up",
+      "subject": "Energy",
+      "category": "multiple_choice",
+      "question": "The Oliver Group recently studied the strong localization of electrons in a qubit array. According to electronic band theory, what type of material is this qubit array?",
+      "answer": "Y",
+      "choices": {
+        "W": "Semimetal",
+        "X": "Semiconductor",
+        "Y": "Insulator",
+        "Z": "Superconductor"
+      }
+    },
+    {
+      "id": 19,
+      "phase": "bonus",
+      "subject": "Energy",
+      "category": "short_answer",
+      "question": "Material scientists at MIT are using machine learning to predict the alkaline dissolution rates of quartz polymorphs. Identify all of the following three minerals that the scientists could be studying: 1) Aragonite; 2) Rutile; 3) Stishovite.",
+      "answer": "3 ONLY"
+    },
+    {
+      "id": 20,
+      "phase": "toss-up",
+      "subject": "Earth and Space",
+      "category": "multiple_choice",
+      "question": "The solar cycle primarily results from magnetic field variations caused by what phenomenon?",
+      "answer": "Z",
+      "choices": {
+        "W": "The Sun’s magnetic axis precesses around its rotational axis",
+        "X": "Convective cells in the Sun’s interior periodically reverse direction",
+        "Y": "The Sun’s corona acquires an induced magnetic field to oppose existing field lines",
+        "Z": "The Sun’s equator rotates faster than its poles"
+      }
+    },
+    {
+      "id": 20,
+      "phase": "bonus",
+      "subject": "Earth and Space",
+      "category": "short_answer",
+      "question": "A 10 solar mass black hole lies between Earth and a star 100 kiloparsecs away. Rank the following possible distances of the black hole from Earth by increasing maximum brightness of the star due to gravitational lensing: 1) 10 kiloparsecs; 2) 50 kiloparsecs; 3) 80 kiloparsecs.",
+      "answer": "1, 3, 2"
+    },
+    {
+      "id": 21,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following molecules can act as a hydrogen bond acceptor but not as a hydrogen bond donor?",
+      "answer": "Y",
+      "choices": {
+        "W": "Water",
+        "X": "Ammonia",
+        "Y": "Dimethyl ether",
+        "Z": "Methane"
+      }
+    },
+    {
+      "id": 21,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "Rank the following three cycloalkanes in order of increasing ring strain: 1) Cyclobutane, 2) Cyclohexane, 3) Cycloheptane.",
+      "answer": "2, 3, 1"
+    },
+    {
+      "id": 22,
+      "phase": "toss-up",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "When evaluated at = 0, what is the derivative with respect to of 𝑒𝑥 (sin 𝑥 + cos 𝑥) (read: e to the power of x times open parantheses sin of x plus cosine of x close parantheses)?",
+      "answer": "2"
+    },
+    {
+      "id": 22,
+      "phase": "bonus",
+      "subject": "Math",
+      "category": "short_answer",
+      "question": "Phoebe draws a triangle of area 10. She then draws a second triangle with two of the same side lengths, but with one side doubled in length. Identify all of the following three values that could be the area of her second triangle: 1) 5; 2) 10; 3) 15.",
+      "answer": "ALL"
+    },
+    {
+      "id": 23,
+      "phase": "toss-up",
+      "subject": "Physics",
+      "category": "multiple_choice",
+      "question": "Adeline is riding a sled and slides down a frictionless incline, starting at some initial velocity. When plotted on a graph, which of the following pairs of variables would result in a straight line?",
+      "answer": "X",
+      "choices": {
+        "W": "The square root of displacement and time",
+        "X": "Velocity squared and displacement",
+        "Y": "Displacement and the square root of time",
+        "Z": "Velocity squared and time"
+      }
+    },
+    {
+      "id": 23,
+      "phase": "bonus",
+      "subject": "Physics",
+      "category": "short_answer",
+      "question": "Steve maintains a 3000-watt fire in his tiny, well-insulated house during a frigid zero-degree celsius night outside. Steve’s walls only lose heat through a single rectangular window with an area of 1 square meter and thickness of 2 centimeters. If the thermal conductivity of glass is 5 watts per meter Kelvin, then to the nearest degree Celsius, what is the temperature inside Steve’s house?",
+      "answer": "12"
+    },
+    {
+      "id": 24,
+      "phase": "toss-up",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Tohelpdeterminetheidentityofseveralclassesofpathogens, Selena labels each with a fluorescent molecule that binds to sulfur. Which of the following classes of pathogens would most likely have the lowest amount of fluorescence?",
+      "answer": "Y",
+      "choices": {
+        "W": "Bacteria",
+        "X": "Virus",
+        "Y": "Viroid",
+        "Z": "Prion"
+      }
+    },
+    {
+      "id": 24,
+      "phase": "bonus",
+      "subject": "Biology",
+      "category": "multiple_choice",
+      "question": "Caleb is eating a cherry and thinking about the polymer that makes the pit so tough. If he wanted to find more of this polymer in his bean plant, which of the following locations should he try?",
+      "answer": "Y",
+      "choices": {
+        "W": "Phloem",
+        "X": "Petiole",
+        "Y": "Root nodule",
+        "Z": "Apical meristem"
+      }
+    },
+    {
+      "id": 25,
+      "phase": "toss-up",
+      "subject": "Chemistry",
+      "category": "multiple_choice",
+      "question": "Which of the following transition metal cations has the most unpaired electrons in its ground state?",
+      "answer": "X",
+      "choices": {
+        "W": "Iron two plus",
+        "X": "Iron three plus",
+        "Y": "Copper one plus",
+        "Z": "Copper two plus"
+      }
+    },
+    {
+      "id": 25,
+      "phase": "bonus",
+      "subject": "Chemistry",
+      "category": "short_answer",
+      "question": "Identify all of the following three chemical reactions that are exothermic: 1) Decomposition of water vapor into hydrogen and oxygen; 2) Conversion of diamond to graphite; 3) Synthesis of glucose from water and carbon dioxide.",
+      "answer": "2 ONLY"
+    }
+  ]
+}
